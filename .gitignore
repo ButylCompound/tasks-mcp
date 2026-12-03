@@ -14,8 +14,8 @@ public_key.cer
 
 # Local editor and tool settings
 .vscode/
-.idea
-.antigravitycli
+.idea/
+.antigravitycli/
 
 # Local deployment notes
 DEPLOYMENT.md
