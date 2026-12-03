@@ -1,7 +1,21 @@
+# Node dependencies, logs and build output
 node_modules/
-.env
 *.log
+dist/
+build/
 
-# Auth config is stored outside the repo in the user's home directory (~/.todo-mcp-config.json)
-# Never commit it — it contains encrypted refresh tokens.
+# Local configuration and authentication
+.env
+# The auth config contains encrypted refresh tokens.
 .todo-mcp-config.json
+state.json
+private_key.pem
+public_key.cer
+
+# Local editor and tool settings
+.vscode/
+.idea
+.antigravitycli
+
+# Local deployment notes
+DEPLOYMENT.md
